@@ -1,0 +1,15 @@
+# Node
+node_modules/
+.next/
+
+# ASP.NET
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+.vs/
+
+# OS
+Thumbs.db
+.DS_Store

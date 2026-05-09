@@ -1,0 +1,4 @@
+/* Tailwind directives — pulls in base, component, and utility classes. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
